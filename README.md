@@ -1,5 +1,8 @@
 # 🏦 Banking API — Pipeline DevSecOps
 
+[![Banking API CI/CD Pipeline](https://github.com/Joaovac08/banking-api-devops/actions/workflows/ci.yml/badge.svg)](https://github.com/Joaovac08/banking-api-devops/actions/workflows/ci.yml)
+
+
 [![Banking API CI Pipeline](https://github.com/Joaovac08/banking-api-devops/actions/workflows/ci.yml/badge.svg)](https://github.com/Joaovac08/banking-api-devops/actions/workflows/ci.yml)
 
 API REST bancária desenvolvida em **Java 17 + Spring Boot 3** com pipeline de CI/CD completo.

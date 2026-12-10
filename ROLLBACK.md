@@ -25,3 +25,18 @@ Se o build atual quebrou a branch main:
 1. No GitHub, reverta o commit que causou o problema com git revert.
 2. Faça o git push origin main.
 3. O Jenkins detectará a mudança automaticamente e rodará o build com o código antigo.
+
+# 🔙 Plano de Rollback
+
+Este documento descreve o procedimento para reverter a aplicação para uma versão anterior em caso de falha no deploy.
+
+## Cenário: A nova versão da imagem Docker (`latest`) apresenta problemas em produção.
+
+### Passos para Rollback:
+1. **Identificar a versão estável anterior:**
+   - Verifique no Docker Hub (`joaovac06/banking-api`) a tag da imagem que estava funcionando. Como o pipeline usa `latest`, é recomendável que o deploy use a tag do SHA do commit (ex: `joaovac06/banking-api:a1b2c3d`) para rastreabilidade.
+
+2. **Reverter o container na VM:**
+   - Pare o container atual:
+     ```bash
+     docker stop banking-api
